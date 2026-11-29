@@ -182,30 +182,7 @@ EinzzTools-main/
 
 ##### General Pages
 * Homepage <- https://einzzcookie.org/
-* Blog <- https://einzzcookie.org/blog
 * Credits <- https://einzzcookie.org/credits
-* Donations <- https://einzzcookie.org/donate
-
-##### Tool Pages
-###### User Tools
-* User Info <- https://einzzcookie.org/user / https://einzzcookie.org/ 
-* User Story <- https://einzzcookie.org/story
-* User Monitoring <- https://einzzcookie.org/monitor
-* User Reposts <- https://einzzcookie.org/reposts
-* User Shared <- https://einzzcookie.org/user-shared
-* User Shared Private <- https://einzzcookie.org/user-shared-private
-
-###### Video Tools
-* Video Info <- https://einzzcookie.org/video
-* Video Comments <- https://einzzcookie.org/comments
-* Video Downloader <- https://einzzcookie.org/download
-* Video Shared <- https://einzzcookie.org/video-shared
-* Video Shared Private <- https://einzzcookie.org/video-shared-private
-
-###### Special Tools
-* Share Anonymously <- https://einzzcookie.org/share
-* User QR-Code <- https://einzzcookie.org/qrcode
-* Link Checker <- https://einzzcookie.org/link-checker
 
 ###### Law Pages
 * ToS <- https://einzzcookie.org/tos
