@@ -104,6 +104,5 @@ Communication & Community:
 
 ## Optional
 
-- [Donation Page](https://einzzcookie.org/donate): Voluntary support page for server maintenance costs
 - [Ko-Fi Donation Page](https://ko-fi.com/einzzcookie): Voluntary support page for server maintenance costs extern
 - [BuyMeACoffee Support Page](https://buymeacoffee.com/einzzcookie): Alternative tipping link for platform hosting extern
