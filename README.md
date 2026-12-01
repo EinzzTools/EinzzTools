@@ -172,7 +172,7 @@ print(status, data["data"]["deleted"])   # e.g. 200 10
 ```text
 EinzzTools-main/
 ├── other/         # Utility functions (QR codes, link checker, fake sharing)
-├── user/          # User-centric modules (info, history, likes, reposts, sharing analyse, stories)
+├── user/          # User-centric modules (info, user region, history, likes, reposts, sharing analyse, stories)
 ├── video/         # Video-centric modules (downloader, comments, info, sharing analyse)
 ├── LICENSE        # Project license
 └── README.md      # Documentation
