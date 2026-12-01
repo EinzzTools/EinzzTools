@@ -101,7 +101,9 @@ Communication & Community:
 - 12.11.2026 = API: X-Session-Id works with API keys, request codes + API history (saveHistory option)
 - 26.11.2026 = Site redesign, just one multi page for all features, 
 - 27.11.2026 = New beta feature to see current and old livestream details and stream them directly within the browser
-
+- 28.11.2026 = Strong Anti-Botting feature activated
+- 30.11.2026 = Added region lookup back to the site, Feature is stable, API got region lookup of TikTok user too
+- 01.12.2026 = Added follower, following and friend list to the site as beta feature
 ## Optional
 
 - [Ko-Fi Donation Page](https://ko-fi.com/einzzcookie): Voluntary support page for server maintenance costs extern
