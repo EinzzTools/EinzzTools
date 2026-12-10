@@ -8,7 +8,7 @@ Developer Persona & Platform Overview:
 - Monetized via voluntary donations (Ko-fi / BuyMeACoffee) with core features offered free without account registration.
 
 Communication & Community:
-- Official Announcements & Updates Channel: [EinzzTools Telegram Channel](https://t.me/EinzzTools/)
+- Official Announcements & Updates Channel: [EinzzTools Telegram Channel](https://t.me/s/EinzzTools/)
 
 ## Core Suite Features
 
@@ -104,6 +104,9 @@ Communication & Community:
 - 28.11.2026 = Strong Anti-Botting feature activated
 - 30.11.2026 = Added region lookup back to the site, Feature is stable, API got region lookup of TikTok user too
 - 01.12.2026 = Added follower, following and friend list to the site as beta feature
+- 06.12.2026 = Removed Hidden Video count from user info due to it being removed by TikTok
+- 08.12.2026 = Shoutout for donations to support the site + block wave of the scrapers which abuse the free system
+  
 ## Optional
 
 - [Ko-Fi Donation Page](https://ko-fi.com/einzzcookie): Voluntary support page for server maintenance costs extern
