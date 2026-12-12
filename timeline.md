@@ -101,11 +101,12 @@ Communication & Community:
 - 12.11.2026 = API: X-Session-Id works with API keys, request codes + API history (saveHistory option)
 - 26.11.2026 = Site redesign, just one multi page for all features, 
 - 27.11.2026 = New beta feature to see current and old livestream details and stream them directly within the browser
-- 28.11.2026 = Strong Anti-Botting feature activated
-- 30.11.2026 = Added region lookup back to the site, Feature is stable, API got region lookup of TikTok user too
-- 01.12.2026 = Added follower, following and friend list to the site as beta feature
-- 06.12.2026 = Removed Hidden Video count from user info due to it being removed by TikTok
-- 08.12.2026 = Shoutout for donations to support the site + block wave of the scrapers which abuse the free system
+- 01.12.2026 = Friends, Followers and Following lists are now a feature
+- 06.12.2026 = Hidden video count feature broke and got removed
+- 08.12.2026 = Scrapers kept hitting the site too much for user data, announcement that those will soon be blocked and that the data of the last 4 months had been poisoned
+- 11.12.2026 = 1.5 hours of downtime due to huge page update relating the Scrapers
+- 12.12.2026 = Scrapers are being blocked, API paths switched, the begger "Herbert" can now randomly appear asking for donations
+
   
 ## Optional
 
