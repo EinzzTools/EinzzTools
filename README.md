@@ -90,7 +90,7 @@ All paths are relative to `/v1/`. Unless noted, method is **GET**.
 # from this repo
 export EINZZTOOLS\_EMAIL="you@example.com"
 export EINZZTOOLS\_API\_KEY="einzztools-xxxxxxxx"
-python examples/other/me.py
+python other/me.py
 ```
 
 ```python
@@ -161,10 +161,9 @@ Supported on the same tools that accept session on the free site (profile, likes
 ├── status.log                ← optional status notes
 ├── python/
 │   └── einzztools.py         ← paid API client (stdlib only)
-└── examples/
-    ├── user/                 ← user\_info, likes, reposts, story, live, monitor
-    ├── video/                ← video\_info, comments, download
-    └── other/                ← me (quota)
+├── user/                     ← user\_info, likes, reposts, story, live, monitor
+├── video/                    ← video\_info, comments, download
+└── other/                    ← me (quota)
 ```
 
 \---
