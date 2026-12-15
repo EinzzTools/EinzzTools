@@ -27,3 +27,17 @@
 ✅ Download worked | Endpoint: GET /v1/download | Status: 200
 ✅ Monitor worked | Endpoint: GET /v1/monitor | Status: 200
 
+=== Status Check (2026-12-15 05:50:32 UTC) ===
+✅ Me (quota) worked | Endpoint: GET /v1/me | Status: 200
+✅ User Info worked | Endpoint: GET /v1/user | Status: 200
+✅ User Info (alias) worked | Endpoint: GET /v1/user/info | Status: 200
+✅ Likes worked | Endpoint: GET /v1/likes | Status: 200
+✅ Reposts worked | Endpoint: GET /v1/reposts | Status: 200
+✅ Story worked | Endpoint: GET /v1/story | Status: 200
+✅ Live worked | Endpoint: GET /v1/live | Status: 200
+✅ Video Info worked | Endpoint: GET /v1/video | Status: 200
+✅ Video Info (alias) worked | Endpoint: GET /v1/video/info | Status: 200
+✅ Comments worked | Endpoint: GET /v1/comments | Status: 200
+✅ Download worked | Endpoint: GET /v1/download | Status: 200
+✅ Monitor worked | Endpoint: GET /v1/monitor | Status: 200
+
