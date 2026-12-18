@@ -2461,3 +2461,17 @@
 ✅ Download worked | Endpoint: GET /v1/download | Status: 200
 ✅ Monitor worked | Endpoint: GET /v1/monitor | Status: 200
 
+=== Status Check (2026-12-18 16:32:13 UTC) ===
+✅ Me (quota) worked | Endpoint: GET /v1/me | Status: 200
+❌ User Info did not work | Endpoint: GET /v1/user | Status: 503 | Response: {"success":false,"message":"Could not load profile data from TikTok (empty response). Retry."}
+❌ User Info (alias) did not work | Endpoint: GET /v1/user/info | Status: 503 | Response: {"success":false,"message":"Could not load profile data from TikTok (empty response). Retry."}
+❌ Likes did not work | Endpoint: GET /v1/likes | Status: 503 | Response: {"success":false,"message":"Could not load profile data from TikTok (empty response). Retry."}
+❌ Reposts did not work | Endpoint: GET /v1/reposts | Status: 503 | Response: {"success":false,"message":"Could not load profile data from TikTok (empty response). Retry."}
+❌ Story did not work | Endpoint: GET /v1/story | Status: 503 | Response: {"success":false,"message":"Could not load profile data from TikTok (empty response). Retry."}
+✅ Live worked | Endpoint: GET /v1/live | Status: 200
+✅ Video Info worked | Endpoint: GET /v1/video | Status: 200
+✅ Video Info (alias) worked | Endpoint: GET /v1/video/info | Status: 200
+❌ Comments did not work | Endpoint: GET /v1/comments | Status: 502 | Response: {"success":false,"message":"Invalid JSON: <!DOCTYPE html><html lang=\"en\" dir=\"ltr\" data-mobile=\"false\"><head><meta charSet=\"UTF-8\"/><meta name"}
+✅ Download worked | Endpoint: GET /v1/download | Status: 200
+❌ Monitor did not work | Endpoint: GET /v1/monitor | Status: 503 | Response: {"success":false,"message":"Could not load profile data from TikTok (empty response). Retry."}
+
