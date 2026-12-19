@@ -106,7 +106,7 @@ Communication & Community:
 - 08.12.2026 = Scrapers kept hitting the site too much for user data, announcement that those will soon be blocked and that the data of the last 4 months had been poisoned
 - 11.12.2026 = 1.5 hours of downtime due to huge page update relating the Scrapers
 - 12.12.2026 = Scrapers are being blocked, API paths switched, the begger "Herbert" can now randomly appear asking for donations
-
+- 19.12.2026 = New Layout of the site, improved performance
   
 ## Optional
 
